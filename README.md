@@ -21,13 +21,13 @@
   
 </div>
 
-🚀 About Me  
+About Me  
 
-- **Systems Programming** – Rust, Go, C, Ada for low-level and high-performance applications.  
-- **Kernel & eBPF** – Writing and optimizing kernel modules and eBPF programs.  
-- **Cloud Architecture & Migrations** – Designing scalable, secure, and highly available cloud environments with AWS and Kubernetes.  
-- **Infrastructure as Code (IaC) & Automation** – Expertise in Terraform, Ansible, and GitHub Actions for efficient infrastructure management.  
-- **Networking & Security** – Advanced knowledge of network architectures, Cilium, and eBPF-based security policies.  
-- **Observability & Monitoring** – Implementing Prometheus, Grafana, and the ELK stack for real-time insights.  
+- **Systems Programming** 
+- **Kernel & eBPF** 
+- **Cloud Architecture & Migrations**  
+- **Infrastructure as Code (IaC) & Automation**
+- **Networking & Security**
+- **Observability & Monitoring**
 
 
