@@ -22,7 +22,6 @@ About Me
 - **Systems Programming** 
 - **Kernel & eBPF** 
 - **Cloud Architecture & Migrations**  
-- **Infrastructure as Code (IaC) & Automation**
 - **Networking & Security**
 - **Observability & Monitoring**
 
