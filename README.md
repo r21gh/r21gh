@@ -17,10 +17,9 @@
   
 </div>
 
-About Me  
+My research focuses on:
 
-- **Systems Security** 
+- **Runtime, baseline-free detection of malicious implants** 
 - **Kernel & eBPF** 
-- **Observability & Monitoring**
 
 
