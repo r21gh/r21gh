@@ -19,10 +19,8 @@
 
 About Me  
 
-- **Systems Programming** 
+- **Systems Security** 
 - **Kernel & eBPF** 
-- **Cloud Architecture & Migrations**  
-- **Networking & Security**
 - **Observability & Monitoring**
 
 
