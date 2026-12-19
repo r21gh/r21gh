@@ -2,8 +2,9 @@
 REZA(1)                     Engineering Manual                     REZA(1)
 
 NAME
-       reza - lead software engineer; systems security, operating
-              systems, cloud-native infrastructure
+       reza - PhD researcher at TU Delft and lead software engineer;
+              systems security, operating systems, cloud-native
+              infrastructure
 
 SYNOPSIS
        reza [--research] [--design] [--secure] <system>
@@ -17,14 +18,14 @@ DESCRIPTION
 
 ### About
 
-I'm a Lead Software Engineer. Most of my work happens at the boundary between the operating system and the infrastructure that runs on top of it. I design and secure distributed systems on Kubernetes, instrument Linux from the inside with eBPF, and write most of it in Go and Python.
+I'm a PhD researcher at [Delft University of Technology (TU Delft)](https://www.tudelft.nl/en/) and a Lead Software Engineer. Most of my work happens at the boundary between the operating system and the infrastructure that runs on top of it. I design and secure distributed systems on Kubernetes, instrument Linux from the inside with eBPF, and write most of it in Go and Python.
 
-Alongside my engineering work I do security research. I try to keep the two connected: research grounded in how real systems fail, and engineering informed by what research shows is possible.
+At TU Delft I do security research. I try to keep the two connected: research grounded in how real systems fail, and engineering informed by what research shows is possible.
 
 ### Research
 
 **Runtime, baseline-free detection of malicious implants.**
-Most detection approaches compare a system against a known-good reference, such as a golden image, a signed manifest, or a trusted snapshot. In practice that reference is often missing, outdated, or itself compromised. My research asks how far we can get without one: identifying implants on a live system from its runtime behavior and internal consistency, using kernel-level visibility through eBPF.
+Most detection approaches compare a system against a known-good reference, such as a golden image, a signed manifest, or a trusted snapshot. In practice that reference is often missing, outdated, or itself compromised. My PhD research asks how far we can get without one: identifying implants on a live system from its runtime behavior and internal consistency, using kernel-level visibility through eBPF.
 
 ### Focus Areas
 
