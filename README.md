@@ -1,25 +1,49 @@
+```
+REZA(1)                     Engineering Manual                     REZA(1)
 
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="30" alt="Linux logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="30" alt="C logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="Python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rust/rust-original.svg" height="30" alt="Rust" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" height="30" alt="Go logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" height="30" alt="Kubernetes logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/terraform/terraform-original.svg" height="30" alt="Terraform logo"  />
-  <img width="12" />
-  
-</div>
+NAME
+       reza - lead software engineer; systems security, operating
+              systems, cloud-native infrastructure
 
-My research focuses on:
+SYNOPSIS
+       reza [--research] [--design] [--secure] <system>
 
-- **Runtime, baseline-free detection of malicious implants** 
-- **Kernel & eBPF** 
+DESCRIPTION
+       Builds and secures distributed systems from the kernel up.
+       Bridges academic security research and production engineering
+       to turn hard problems into systems that are secure, reliable,
+       and built to scale.
+```
 
+### About
 
+I'm a Lead Software Engineer. Most of my work happens at the boundary between the operating system and the infrastructure that runs on top of it. I design and secure distributed systems on Kubernetes, instrument Linux from the inside with eBPF, and write most of it in Go and Python.
+
+Alongside my engineering work I do security research. I try to keep the two connected: research grounded in how real systems fail, and engineering informed by what research shows is possible.
+
+### Research
+
+**Runtime, baseline-free detection of malicious implants.**
+Most detection approaches compare a system against a known-good reference, such as a golden image, a signed manifest, or a trusted snapshot. In practice that reference is often missing, outdated, or itself compromised. My research asks how far we can get without one: identifying implants on a live system from its runtime behavior and internal consistency, using kernel-level visibility through eBPF.
+
+### Focus Areas
+
+| Area | What that means in practice |
+|---|---|
+| **Systems security** | Runtime threat detection, kernel-level integrity, attack-surface reduction |
+| **Operating systems** | Linux internals, kernel instrumentation, eBPF programs and tooling |
+| **Cloud-native infrastructure** | Architecture, hardening, and operations of Kubernetes-based platforms |
+| **Distributed systems** | Designing services that stay correct and observable under failure |
+
+### Toolbox
+
+**Languages:** Go · Python · C · Rust<br>
+**Systems:** Linux · eBPF<br>
+**Infrastructure:** Kubernetes · Terraform
+
+### Principles
+
+- **Secure by design.** Security added after the fact is usually just mitigation.
+- **Observe everything.** You cannot defend or debug what you cannot see.
+- **Prefer simple and correct to clever and fragile.**
+- **Research should ship.** An idea is proven when it runs in production.
